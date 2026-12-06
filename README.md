@@ -2,7 +2,7 @@
 
 Applied Data Science & AI student at Zuyd University of Applied Sciences in Maastricht. I build data pipelines, machine learning models and AI-powered apps.
 
-🔎 **Open to internships from September 2027** in data science, data engineering and applied AI.
+🔎 **Open to internships from September 2027**
 
 ## Featured projects
 
